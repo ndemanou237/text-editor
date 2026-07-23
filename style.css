@@ -9,6 +9,11 @@ body{
     align-items: center;
     min-height: 100vh;
     background-color: whitesmoke;
+    flex-direction: column;
+    gap: 20px;
+}
+body .text{
+    font-size: 2rem
 }
 .editeur{
     width: 50%;
